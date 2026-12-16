@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minha cotação | Induslab</title>
+  <link rel="icon" type="image/svg+xml" href="IMAGENS/LOGO-INDUSLAB-ICONE.svg">
+  <link rel="stylesheet" href="carrinho-v2.css">
+</head>
+<body>
+
+<!-- =========================================================
+     CARRINHO DE COTAÇÃO v2 (estilo app, só visual)
+     "Deslizar para remover": só visual, fixo no 2º item (.is-swiped).
+     ========================================================= -->
+<main class="h3-cart-page">
+  <section class="h3-cart" aria-labelledby="h3CartTitle">
+
+    <!-- Topo -->
+    <header class="h3-cart__top">
+      <a href="index.html" class="h3-cart__icon" aria-label="Voltar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      </a>
+      <button type="button" class="h3-cart__icon" aria-label="Limpar cotação">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg>
+      </button>
+    </header>
+
+    <h1 class="h3-cart__title" id="h3CartTitle">Minha cotação</h1>
+    <p class="h3-cart__sub">2 produtos · 3 unidades</p>
+
+    <!-- Itens -->
+    <ul class="h3-cart__list">
+
+      <!-- Item 1 -->
+      <li class="h3-cart-item">
+        <div class="h3-cart-item__card">
+          <div class="h3-cart-item__img">
+            <img src="img/victor-kira.png" alt="Leitor de microplacas VICTOR Kira" width="64" height="64">
+          </div>
+          <div class="h3-cart-item__info">
+            <h2 class="h3-cart-item__name">Leitor de Microplacas VICTOR Kira</h2>
+            <p class="h3-cart-item__desc">Revvity · Leitor de microplacas</p>
+            <p class="h3-cart-item__sku">SKU IN10000000</p>
+          </div>
+          <div class="h3-cart-qty" role="group" aria-label="Quantidade">
+            <button type="button" aria-label="Diminuir">&minus;</button>
+            <span>1</span>
+            <button type="button" aria-label="Aumentar">+</button>
+          </div>
+        </div>
+        <button type="button" class="h3-cart-item__remove" aria-label="Remover Leitor de Microplacas VICTOR Kira">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg>
+        </button>
+      </li>
+
+      <!-- Item 2 (estado "deslizado" mostrando o remover) -->
+      <li class="h3-cart-item is-swiped">
+        <div class="h3-cart-item__card">
+          <div class="h3-cart-item__img">
+            <img src="img/panthera-e2.jpg" alt="Microscópio Panthera E2 com Moticam BTI10" width="64" height="64">
+          </div>
+          <div class="h3-cart-item__info">
+            <h2 class="h3-cart-item__name">Microscópio Panthera E2 com Moticam BTI10</h2>
+            <p class="h3-cart-item__desc">Motic · Trinocular com câmera tablet</p>
+            <p class="h3-cart-item__sku">SKU C2+BMH4000X</p>
+          </div>
+          <div class="h3-cart-qty" role="group" aria-label="Quantidade">
+            <button type="button" aria-label="Diminuir">&minus;</button>
+            <span>2</span>
+            <button type="button" aria-label="Aumentar">+</button>
+          </div>
+        </div>
+        <button type="button" class="h3-cart-item__remove" aria-label="Remover Microscópio Panthera E2 com Moticam BTI10">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg>
+        </button>
+      </li>
+
+    </ul>
+
+    <a href="index.html" class="h3-cart__more">+ Adicionar mais produtos</a>
+
+    <!-- Rodapé -->
+    <footer class="h3-cart__foot">
+      <div class="h3-cart__line">
+        <span>Preço e prazo</span>
+        <strong>Enviados na proposta</strong>
+      </div>
+
+      <div class="h3-cart__bar">
+        <div class="h3-cart__total">
+          <span>Total na cotação</span>
+          <strong>3 unidades</strong>
+        </div>
+        <a href="#" class="h3-cart__cta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l3 3v13H5V4h3zM9 11h6M9 15h4"/></svg>
+          Solicitar orçamento
+        </a>
+      </div>
+    </footer>
+
+  </section>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carrinho de cotação | Induslab</title>
+  <link rel="icon" type="image/svg+xml" href="IMAGENS/LOGO-INDUSLAB-ICONE.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="carrinho.css">
+</head>
+<body>
+
+<!-- =========================================================
+     1. HEADER (Projeto 3: azul dominante)
+     ========================================================= -->
+<div class="h3-header-space" aria-hidden="true"></div>
+<header class="h3-header" id="h3Header">
+
+  <!-- Topbar com mensagens rotativas -->
+  <div class="h3-topbar">
+    <div class="h3-container h3-topbar__in">
+      <div class="h3-ticker">
+        <p class="is-on">Cotação rápida por WhatsApp</p>
+        <p>Envio para todo o Brasil</p>
+        <p>Atendemos licitações e órgãos públicos</p>
+        <p>Atendimento técnico especializado</p>
+      </div>
+      <nav class="h3-topbar__links" aria-label="Links rápidos">
+        <a href="/como-cotar">Como cotar</a>
+        <a href="/licitacoes">Licitações</a>
+        <a class="h3-topbar__tel" href="tel:08004440009">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>
+          0800 444 0009
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Linha principal -->
+  <div class="h3-main">
+    <div class="h3-container h3-main__in">
+
+      <button class="h3-burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="h3Nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a class="h3-logo" href="/"><img src="IMAGENS/LOGO-INDUSLAB-BRANCO.png" alt="Induslab" width="160" height="58"></a>
+
+      <form class="h3-search" action="/catalogsearch/result/" method="get" role="search">
+        <select class="h3-search__cat" name="cat" aria-label="Categoria">
+          <option value="">Todas</option>
+          <option>Equipamentos</option>
+          <option>Micropipetas</option>
+          <option>Biologia molecular</option>
+          <option>Plásticos</option>
+          <option>Reagentes</option>
+        </select>
+        <input class="h3-search__input" type="search" name="q" placeholder="Busque por produto, marca ou código" aria-label="Buscar" autocomplete="off">
+        <button class="h3-search__btn" type="submit" aria-label="Buscar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        </button>
+
+        <!-- Painel de sugestões (abre no foco) -->
+        <div class="h3-suggest" hidden>
+          <p class="h3-suggest__title">Mais buscados</p>
+          <ul class="h3-suggest__chips">
+            <li><a href="/catalogsearch/result/?q=micropipeta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>Micropipeta</a></li>
+            <li><a href="/catalogsearch/result/?q=ponteira"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>Ponteiras</a></li>
+            <li><a href="/catalogsearch/result/?q=centrifuga"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>Centrífuga</a></li>
+            <li><a href="/catalogsearch/result/?q=microscopio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>Microscópio</a></li>
+            <li><a href="/catalogsearch/result/?q=placa+de+petri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>Placa de Petri</a></li>
+            <li><a href="/catalogsearch/result/?q=tubo+falcon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>Tubo Falcon</a></li>
+          </ul>
+          <p class="h3-suggest__title">Marcas</p>
+          <ul class="h3-suggest__chips h3-suggest__chips--line">
+            <li><a href="/catalogsearch/result/?q=twist">Twist Bioscience</a></li>
+            <li><a href="/revvity">Revvity</a></li>
+            <li><a href="/catalogsearch/result/?q=motic">Motic</a></li>
+            <li><a href="/sartorius">Sartorius</a></li>
+            <li><a href="/corning">Corning</a></li>
+          </ul>
+          <p class="h3-suggest__foot">Não achou? <a href="/quotation/quote/">Peça na cotação que a gente busca →</a></p>
+        </div>
+      </form>
+
+      <nav class="h3-actions" aria-label="Conta e cotação">
+        <a class="h3-act" href="/customer/account/login/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+          <span><small>Olá, faça seu</small><b>Login</b></span>
+        </a>
+        <a class="h3-act h3-act--wa" href="https://wa.me/558004440009" target="_blank" rel="noopener">
+          <img src="IMAGENS/ICONE-WHATSAPP.svg" alt="" width="24" height="24">
+          <span><small>Fale conosco</small><b>WhatsApp</b></span>
+        </a>
+        <a class="h3-act h3-act--quote" href="/quotation/quote/">
+          <span class="h3-act__ico">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h3"/></svg>
+            <span class="h3-badge" data-quote-count>3</span>
+          </span>
+          <span><small>Minha</small><b>Cotação</b></span>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Barra de categorias (vira gaveta no mobile) -->
+  <nav class="h3-nav" id="h3Nav" aria-label="Categorias">
+    <div class="h3-container h3-nav__in">
+
+      <div class="h3-drawer__head">
+        <img src="IMAGENS/LOGO-INDUSLAB-BRANCO.png" alt="Induslab" width="120" height="43">
+        <button class="h3-drawer__close" type="button" aria-label="Fechar menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <div class="h3-all">
+        <button class="h3-all__btn" type="button" aria-expanded="false" aria-controls="h3Mega">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          Todas as categorias
+          <svg class="h3-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+
+        <div class="h3-mega" id="h3Mega" hidden>
+          <ul class="h3-mega__tabs" role="tablist" aria-label="Categorias">
+            <li><button class="h3-mega__tab" type="button" role="tab" aria-selected="true" aria-controls="h3PanEquip">Equipamentos<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></li>
+            <li><button class="h3-mega__tab" type="button" role="tab" aria-selected="false" aria-controls="h3PanLiq">Manipulação de líquidos<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></li>
+            <li><button class="h3-mega__tab" type="button" role="tab" aria-selected="false" aria-controls="h3PanMol">Biologia molecular<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></li>
+            <li><button class="h3-mega__tab" type="button" role="tab" aria-selected="false" aria-controls="h3PanCons">Consumíveis<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></li>
+          </ul>
+
+          <div class="h3-mega__panel" id="h3PanEquip" role="tabpanel">
+            <div>
+              <p class="h3-mega__title">Equipamentos</p>
+              <ul class="h3-mega__list">
+                <li><a href="#">Microscópios</a></li><li><a href="#">Centrífugas</a></li>
+                <li><a href="#">Leitores de microplacas</a></li><li><a href="#">Termocicladores</a></li>
+                <li><a href="#">Agitadores</a></li><li><a href="#">Balanças</a></li>
+                <li><a href="#">Banhos-maria</a></li><li><a href="#">Estufas</a></li>
+              </ul>
+              <a class="h3-mega__all" href="#">Ver todos os equipamentos →</a>
+            </div>
+            <a class="h3-mega__promo" href="/catalogsearch/result/?q=panthera">
+              <small>Destaque</small><b>Microscópios Motic Panthera E2</b><span>Solicitar cotação →</span>
+            </a>
+          </div>
+
+          <div class="h3-mega__panel" id="h3PanLiq" role="tabpanel" hidden>
+            <div>
+              <p class="h3-mega__title">Manipulação de líquidos</p>
+              <ul class="h3-mega__list">
+                <li><a href="#">Micropipetas monocanal</a></li><li><a href="#">Micropipetas multicanal</a></li>
+                <li><a href="#">Ponteiras</a></li><li><a href="#">Pipetadores</a></li>
+                <li><a href="#">Dispensadores</a></li><li><a href="#">Suportes</a></li>
+              </ul>
+              <a class="h3-mega__all" href="#">Ver toda a categoria →</a>
+            </div>
+            <a class="h3-mega__promo" href="/catalogsearch/result/?q=labmate">
+              <small>Linha completa</small><b>Micropipetas Labmate Pro</b><span>De 0,1 µL a 10 mL →</span>
+            </a>
+          </div>
+
+          <div class="h3-mega__panel" id="h3PanMol" role="tabpanel" hidden>
+            <div>
+              <p class="h3-mega__title">Biologia molecular</p>
+              <ul class="h3-mega__list">
+                <li><a href="#">Extração de DNA/RNA</a></li><li><a href="#">PCR e qPCR</a></li>
+                <li><a href="#">Painéis NGS</a></li><li><a href="#">Enzimas</a></li>
+                <li><a href="#">Anticorpos</a></li><li><a href="#">Proteínas recombinantes</a></li>
+              </ul>
+              <a class="h3-mega__all" href="#">Ver toda a categoria →</a>
+            </div>
+            <a class="h3-mega__promo" href="/catalogsearch/result/?q=twist">
+              <small>Em destaque</small><b>Twist Bioscience: painéis NGS</b><span>Conhecer a linha →</span>
+            </a>
+          </div>
+
+          <div class="h3-mega__panel" id="h3PanCons" role="tabpanel" hidden>
+            <div>
+              <p class="h3-mega__title">Consumíveis</p>
+              <ul class="h3-mega__list">
+                <li><a href="#">Plásticos</a></li><li><a href="#">Vidrarias</a></li>
+                <li><a href="#">Meios de cultura</a></li><li><a href="#">Reagentes</a></li>
+                <li><a href="#">Placas e microplacas</a></li><li><a href="#">Tubos</a></li>
+              </ul>
+              <a class="h3-mega__all" href="#">Ver toda a categoria →</a>
+            </div>
+            <a class="h3-mega__promo" href="/catalogsearch/result/?q=corning">
+              <small>Mais cotados</small><b>Plásticos Corning e Greiner</b><span>Ver produtos →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <ul class="h3-links">
+        <li><a href="#">Micropipetas</a></li>
+        <li><a href="#">Microscópios</a></li>
+        <li><a href="#">PCR e qPCR</a></li>
+        <li><a href="#">NGS <span class="h3-tag">Twist</span></a></li>
+        <li><a href="#">Plásticos</a></li>
+        <li><a href="#">Reagentes</a></li>
+      </ul>
+
+      <div class="h3-nav__right">
+        <a href="#marcas">Marcas</a>
+        <a class="h3-nav__cta" href="/quotation/quote/">Cotação rápida</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="h3-overlay" hidden></div>
+</header>
+
+<main id="h3Main">
+<!-- =========================================================
+     CARRINHO DE COTAÇÃO (visual: sem lógica de quantidade)
+     ========================================================= -->
+<div class="h3-quote">
+  <div class="h3-container">
+
+    <!-- Cabeçalho -->
+    <nav class="h3-quote__crumbs" aria-label="Você está em">
+      <a href="index.html">Início</a> <span aria-hidden="true">/</span> Carrinho de cotação
+    </nav>
+
+    <ol class="h3-quote__steps" aria-label="Etapas da cotação">
+      <li class="is-active" aria-current="step"><span>1</span> Produtos</li>
+      <li><span>2</span> Seus dados</li>
+      <li><span>3</span> Proposta por e-mail</li>
+    </ol>
+
+    <header class="h3-quote__head">
+      <p class="h3-section__kicker">Cotação</p>
+      <h1 class="h3-quote__title">Seu carrinho de cotação</h1>
+      <p class="h3-quote__lead">Revise os produtos e as quantidades. Nossa equipe envia a proposta com preço e prazo.</p>
+    </header>
+
+    <div class="h3-quote__grid">
+
+      <!-- Lista de itens -->
+      <section class="h3-quote__list" aria-label="Produtos na cotação">
+        <div class="h3-quote__list-head" aria-hidden="true">
+          <span>Produto</span>
+          <span>Quantidade</span>
+          <span class="h3-sr">Remover</span>
+        </div>
+
+        <!-- Item 1 -->
+        <article class="h3-item">
+          <a href="#" class="h3-item__img">
+            <img src="img/victor-kira.png" alt="Leitor de microplacas VICTOR Kira">
+          </a>
+          <div class="h3-item__info">
+            <p class="h3-item__brand">Revvity</p>
+            <h2 class="h3-item__name"><a href="#">Leitor de Microplacas VICTOR Kira</a></h2>
+            <p class="h3-item__desc">Leitor de microplacas para ensaios em placas de 96 poços.</p>
+            <p class="h3-item__sku">SKU: <strong>IN10000000</strong></p>
+          </div>
+          <div class="h3-qty" role="group" aria-label="Quantidade">
+            <button type="button" class="h3-qty__btn" aria-label="Diminuir">&minus;</button>
+            <input type="text" class="h3-qty__input" value="1" inputmode="numeric" aria-label="Quantidade">
+            <button type="button" class="h3-qty__btn" aria-label="Aumentar">+</button>
+          </div>
+          <button type="button" class="h3-item__remove" aria-label="Remover item da cotação">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg>
+            <span>Remover</span>
+          </button>
+        </article>
+
+        <!-- Item 2 -->
+        <article class="h3-item">
+          <a href="#" class="h3-item__img">
+            <img src="img/panthera-e2.jpg" alt="Microscópio Panthera E2 com câmera Moticam BTI10">
+          </a>
+          <div class="h3-item__info">
+            <p class="h3-item__brand">Motic</p>
+            <h2 class="h3-item__name"><a href="#">Microscópio Panthera E2 Trinocular com Moticam BTI10</a></h2>
+            <p class="h3-item__desc">Microscópio biológico trinocular com câmera tablet para captura e visualização de imagens.</p>
+            <p class="h3-item__sku">SKU: <strong>C2+BMH4000X</strong></p>
+          </div>
+          <div class="h3-qty" role="group" aria-label="Quantidade">
+            <button type="button" class="h3-qty__btn" aria-label="Diminuir">&minus;</button>
+            <input type="text" class="h3-qty__input" value="2" inputmode="numeric" aria-label="Quantidade">
+            <button type="button" class="h3-qty__btn" aria-label="Aumentar">+</button>
+          </div>
+          <button type="button" class="h3-item__remove" aria-label="Remover item da cotação">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg>
+            <span>Remover</span>
+          </button>
+        </article>
+
+        <div class="h3-quote__list-foot">
+          <a href="index.html" class="h3-link">&larr; Continuar adicionando produtos</a>
+          <label class="h3-quote__note">
+            <span>Observações para a equipe (opcional)</span>
+            <textarea rows="3" placeholder="Ex.: preciso de certificado de calibração, entrega em Campinas (SP)..."></textarea>
+          </label>
+        </div>
+      </section>
+
+      <!-- Resumo -->
+      <aside class="h3-summary" aria-label="Resumo da cotação">
+        <h2 class="h3-summary__title">Resumo da cotação</h2>
+        <ul class="h3-summary__rows">
+          <li><span>Produtos diferentes</span><strong>2</strong></li>
+          <li><span>Unidades no total</span><strong>3</strong></li>
+          <li><span>Preço</span><strong class="h3-summary__muted">Enviado na proposta</strong></li>
+        </ul>
+
+        <a href="#" class="h3-btn h3-btn--primary h3-btn--block">
+          Solicitar orçamento
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <p class="h3-summary__hint">Na próxima etapa você informa seus dados. Sem compromisso de compra.</p>
+
+        <div class="h3-summary__help">
+          <p>Dúvidas sobre algum item?</p>
+          <a href="https://wa.me/558004440009" target="_blank" rel="noopener" class="h3-summary__wa">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>
+            Falar no WhatsApp
+          </a>
+          <p class="h3-summary__tel">ou ligue <strong>0800 444 0009</strong></p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- =========================================================
+     9. RODAPÉ (newsletter + colunas + unidades)
+     ========================================================= -->
+<footer class="h3-footer" aria-labelledby="h3FootTitle">
+  <h2 class="h3-sr" id="h3FootTitle">Rodapé</h2>
+
+  <!-- Newsletter -->
+  <div class="h3-container">
+    <div class="h3-news">
+      <div class="h3-news__text">
+        <span class="h3-news__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+        <div>
+          <p class="h3-news__title">Novidades para o seu laboratório</p>
+          <p class="h3-news__sub">Lançamentos, linhas em destaque e condições especiais direto no seu e-mail.</p>
+        </div>
+      </div>
+      <form class="h3-news__form" action="/newsletter/subscriber/new/" method="post">
+        <label class="h3-sr" for="h3NewsEmail">Seu e-mail</label>
+        <input id="h3NewsEmail" type="email" name="email" placeholder="Seu melhor e-mail" required autocomplete="email">
+        <button class="h3-btn h3-btn--white" type="submit">Quero receber</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Colunas -->
+  <div class="h3-container h3-footer__cols">
+    <div class="h3-footer__brand">
+      <a href="/"><img src="IMAGENS/LOGO-INDUSLAB-BRANCO.png" alt="Induslab" width="160" height="58" loading="lazy"></a>
+      <p>Distribuidora de produtos para laboratório desde 1992. Equipamentos, consumíveis e reagentes das principais marcas, com cotação rápida e atendimento técnico.</p>
+       <a class="h3-footer__social" href="https://www.instagram.com/induslab/" target="_blank" rel="noopener" aria-label="Induslab no Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/></svg>
+        </a>
+      <a class="h3-footer__social" href="https://www.linkedin.com/company/induslab" target="_blank" rel="noopener" aria-label="Induslab no LinkedIn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7"/></svg>
+      </a>
+    </div>
+
+    <nav class="h3-footer__col" aria-label="Categorias">
+      <p class="h3-footer__title">Categorias</p>
+      <ul>
+        <li><a href="#">Equipamentos</a></li>
+        <li><a href="#">Micropipetas</a></li>
+        <li><a href="#">Biologia molecular</a></li>
+        <li><a href="#">Plásticos</a></li>
+        <li><a href="#">Reagentes</a></li>
+        <li><a href="#marcas">Marcas</a></li>
+      </ul>
+    </nav>
+
+    <nav class="h3-footer__col" aria-label="Institucional">
+      <p class="h3-footer__title">Institucional</p>
+      <ul>
+        <li><a href="/sobre-nos">Nossa história</a></li>
+        <li><a href="/como-cotar">Como cotar</a></li>
+        <li><a href="/licitacoes">Licitações e empenho</a></li>
+        <li><a href="/politica-de-privacidade">Política de privacidade</a></li>
+        <li><a href="/customer/account/login/">Minha conta</a></li>
+      </ul>
+    </nav>
+
+    <div class="h3-footer__col">
+      <p class="h3-footer__title">Atendimento</p>
+      <ul class="h3-footer__contact">
+        <li><a href="tel:08004440009"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span><small>Ligação gratuita</small>0800 444 0009</span></a></li>
+        <li><a href="https://wa.me/558004440009" target="_blank" rel="noopener"><img src="IMAGENS/ICONE-WHATSAPP.svg" alt="" width="20" height="20"><span><small>WhatsApp</small>Cotação rápida</span></a></li>
+        <li><a href="mailto:loja@induslab.com.br"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><small>E-mail</small>loja@induslab.com.br</span></a></li>
+      </ul>
+      <a class="h3-btn h3-btn--white h3-footer__cta" href="/quotation/quote/">Minha cotação</a>
+    </div>
+  </div>
+
+  <!-- Unidades -->
+  <div class="h3-container">
+    <div class="h3-footer__units">
+      <p class="h3-footer__title">Unidades</p>
+      <ul>
+        <li><b>Londrina (PR)</b><span>Sede</span></li>
+        <li><b>Campinas (SP)</b><span>Filial</span></li>
+        <li><b>Lauro de Freitas (BA)</b><span>Induslab Nordeste</span></li>
+        <li><b>Recife (PE)</b><span>Induslab Nordeste</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Barra final -->
+  <div class="h3-footer__bottom">
+    <div class="h3-container h3-footer__bottom-in">
+      <p>© <span data-year>2026</span> Induslab Comércio de Produtos para Laboratórios Ltda · CNPJ 05.897.011/0001-30</p>
+      <ul class="h3-footer__pay" aria-label="Formas de pagamento">
+        <li>Boleto</li><li>Pix</li><li>Empenho</li>
+      </ul>
+      <button class="h3-totop" type="button" aria-label="Voltar ao topo" data-totop>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      </button>
+    </div>
+  </div>
+</footer>
+</main>
+
+<script src="js.js"></script>
+</body>
+</html>
